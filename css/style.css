@@ -1,0 +1,71 @@
+.navbar {
+
+display: flex;
+
+align-items: center;
+
+gap: 20px;
+
+padding: 15px 25px;
+
+background-color: #ff0000;
+
+}
+
+.logo {
+
+height: 100px;
+
+width: auto;
+
+}
+
+.navbutton {
+
+text-decoration: none;
+
+color: black;
+
+background-color: white;
+
+padding: 10px 15px;
+
+border-radius: 5px;
+
+}
+
+.navbutton:hover {
+
+background-color: #cccccc;
+
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+    width: 80%;
+    margin: 30px auto;
+}
+
+.container div {
+    background-color: #eeeeee;
+    padding: 10px;
+    min-height: 350px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.ContIMG {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+.container h2 {
+    font-size: 18px;
+    text-align: center;
+    overflow-wrap: break-word;
+}
+
